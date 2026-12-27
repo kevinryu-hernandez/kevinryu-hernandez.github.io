@@ -10,7 +10,7 @@ html {
 
 body {
     font-family: 'Segoe UI', system-ui, sans-serif;
-    background: linear-gradient(180deg, #e0f2fe 0%, #f8fafc 45%, #fef9c3 100%);
+    background-color: #e0f2fe;
     color: #1e293b;
     line-height: 1.6;
 }
