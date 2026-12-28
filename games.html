@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" <meta name="viewport" content="width=device-width, initial-scale=1.0" <title>All Games - Kevin
+    Ryu Hernandez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <h1>ALL MY GAMES</h1>
+        <p>My Games Collection &amp; Python Pygame.</p>
+        <div class="hero-buttons">
+            <a href="index.html" class="btn secondary">&larr; Back To Home</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="games" class="section" <h2 class="section-title">GAME LIBRARY</h2>
+
+            <!-- CATEGORY FILTER BUTTONS & SEARCH BAR -->
+            <div class="filter-bar">
+                <button class="btn primary filter-btn" data-filter="all">All Games</button>
+                <button class="btn secondary filter-btn" data-filter="makecode">MakeCode Arcade</button>
+                <button class="btn secondary filter-btn" data-filter="python">Python &amp; Pygame</button>
+                <input type="text" id="searchInput" placeholder="Search Game Title...">
+            </div>
+ 
+            <div class="game-grid">
+                <!-- GAME CARD 1 -->
+                 <article class="card" data-category="makecode">
+                    <div class="tag">MAKECODE &bull; Arcade</div>
+                    <h3>Coin Collector 2D</h3>
+                    <div class="game-screen">
+                        <iframe src="https://kevinryu-hernandez.github.io/makecode-coin-collector" allowfullscreen></iframe>
+                    </div>
+                    <p>Collect Coins Before The Timer Runs Out And Dogde Enemy.</p>
+                    <div class="=card-actions">
+                        <a href="https://kevinryu-hernandez.io/makecode-coin-collector" target="_blank" class="btn primary">Play Game</a>
+                        <a href="https://github.com/kevinryu-hernandez" target="_blank" class="btn secondary">Source Code</a>
+                    </div>
+                 </article>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
