@@ -134,7 +134,7 @@ body {
     margin-bottom: 24px;
 }
 
-/* MY GAME PROJECTS */
+/* MY GAME PROJECTS a */
 .game-grid {
     display: flex;
     flex-direction: column;
@@ -276,4 +276,49 @@ footer {
     margin-top: 40px;
     color: #475569;
     font-size: 14px;
+}
+
+/* FILTER BAR & SEARCH INPUT (GAMES.HTML) */
+
+.fiter-bar {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+    align-items: center;
+}
+
+.filter-btn {
+    cursor: pointer;
+    border-radius: 25px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+#searchInput,
+#gameSearch,
+input[type="text"],
+input[type="search"] {
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: 1.5px solid #cbd5e1;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    min-width: 240px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all 0.2s ease;
+}
+
+#searchInput:focus,
+#gameSearch:focus,
+input[type="text"]:focus,
+input[type="search"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
 }
